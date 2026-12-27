@@ -1,16 +1,10 @@
-# gorstak-site
+# gorstak.eu
 
-> **Gorstak download page.** Static HTML page with a profile sidebar and download links.
->
-> Live at **https://gorstak.eu** (GitHub Pages, custom domain).
+This repository builds the [Gorstak download page](https://gorstak.eu). It contains the site layout, assets and publishing scripts. The buttons link to software and external hosting services.
 
----
+If you are downloading a program, check its project page for installation requirements, checksums and known risks. A working download link says nothing about the file's publisher or compatibility.
 
-## Overview
-
-gorstak-site is a single static page with one centered column, top to bottom: icon, name and description, the Gorstaks AI and FTTS buttons, a row of social links, then the MediaFire and Pixeldrain download buttons. It is hosted on GitHub Pages under the `gorstaks` account at the custom domain `gorstak.eu`.
-
----
+If you are editing the site, start with the [project structure](#project-structure) and [deployment steps](#deployment).
 
 ## Project Structure
 
